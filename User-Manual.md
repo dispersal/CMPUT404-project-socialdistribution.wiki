@@ -29,7 +29,7 @@ frontend/friendrequest/ will display all friend requests you have received, with
 
 **Navbar**
 
-Dispersal has a main navbar with the following buttons: Your feed, public feed, your author feed, your friend requests, and a button to log out.
+Dispersal has a main navbar with the following buttons: Your feed (posts visible to you), public feed (all public posts), your author feed (your profile and your posts), your friend requests, and a button to log out.
 
 ## Admin Actions
 
