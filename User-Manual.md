@@ -42,5 +42,5 @@ To edit the site preferences regarding serving other servers images and posts go
 To add an external node, navigate to the Servers portion, which will bring up a form to add a server. The server and api should be the url of the external server you want to add, with the username and password that of an account created on that external node.
 
 **Approving Users**
-To approve a newly registered user to use your app, as an admin navigate to 'https://dispersal-app.herokuapp.com/approve'. From here there will be a list of unapproved users. To approve a user, simply click on their username, and that user will be automatically approved.
+To approve a newly registered user to use your app, as an admin navigate to `https://dispersal-app.herokuapp.com/approve`. From here there will be a list of unapproved users. To approve a user, simply click on their username, and that user will be automatically approved.
 
