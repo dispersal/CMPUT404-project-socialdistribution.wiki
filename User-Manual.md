@@ -1,5 +1,6 @@
 To use Dispersal:
 
+**Feeds**
 frontend/posts/feed/ displays all posts with that are visible to the currently authenticated user.
 
 frontend/posts/public/ displays all posts marked with a visibility of public.
