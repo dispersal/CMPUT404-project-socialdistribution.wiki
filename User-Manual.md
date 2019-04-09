@@ -39,7 +39,7 @@ To get to any of the admin settings go to the admin panel at `https://dispersal-
 To edit the site preferences regarding serving other servers images and posts go to the Site Preferences portion of the admin panel and update the settings to reflect what you want to occur. 
 
 **Adding nodes**
-To add an external node, navigate to the Servers portion, which will bring up a form to add a server. The server and api should be the url of the external server you want to add, with the username and password that of an account created on that external node.
+To add an external node, navigate to the Servers portion, which will bring up a form to add a server. Enter the server hostname in the url entry and add the url for the root api endpoint such as `http://example.com` with no trailing slashes. Add the username and password that of an account created on that external node.
 
 **Approving Users**
 To approve a newly registered user to use your app, as an admin navigate to `https://dispersal-app.herokuapp.com/approve`. From here there will be a list of unapproved users. To approve a user, simply click on their username, and that user will be automatically approved.
