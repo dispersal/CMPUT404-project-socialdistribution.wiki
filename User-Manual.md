@@ -1,6 +1,6 @@
 To use Dispersal:
 
-##Frontend##
+## Frontend
 
 **Feeds**
 
@@ -31,5 +31,10 @@ frontend/friendrequest/ will display all friend requests you have received, with
 
 Dispersal has a main navbar with the following buttons: Your feed, public feed, your author feed, your friend requests, and a button to log out.
 
+## Admin Actions
 
+To get to any of the admin settings go to the admin panel at `https://dispersal-app.herokuapp.com/admin` and log in as an admin account.
+
+**Updating Site Options**
+To edit the site preferences regarding serving other servers images and posts go to the Site Preferences portion of the admin panel and update the settings to reflect what you want to occur. 
 
