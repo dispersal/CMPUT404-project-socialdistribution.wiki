@@ -1,1 +1,23 @@
 To use Dispersal:
+
+frontend/posts/feed/ displays all posts with that are visible to the currently authenticated user.
+
+frontend/posts/public/ displays all posts marked with a visibility of public.
+
+Within the feeds, clicking comment will direct the user to a detailed view of that post, and allow the user to comment on that post. Hitting enter will submit that comment, and to view your newly created comment you must refresh the page.
+
+Clicking an authors name of a post will direct you to that authors feed/profile.
+
+If a post is external (not created by a local user), there will be an icon displaying that the post is foreign, and hovering over the icon will indicate where the post originated from.
+
+frontend/author/authorid/posts/ displays a feed with all posts created by that user, as well as that users profile. If you are viewing your own feed, you have the option to edit your profile, or pull in your github activity. NOTE to pull in your github activity, you must enter your github username in your profile.
+
+frontend/posts/create/ allows a user to create a post, with only title and content being required. The user can then set the visibility, content type, and upload images. To add a user to a private post, set the visibility type to private. An input box will appear, that allows the user to search for local users. Clicking add user will add the currently displayed user to see that post.
+Submitting the form will create the post, and redirect the user to their feed.
+
+frontend/friendrequest/ will display all friend requests you have received, with the option to accept or decline the friend request.
+
+Dispersal has a main navbar with the following buttons: Your feed, public feed, your author feed, your friend requests, and a button to log out.
+
+
+
