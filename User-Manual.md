@@ -1,5 +1,7 @@
 To use Dispersal:
 
+##Frontend##
+
 **Feeds**
 
 frontend/posts/feed/ displays all posts with that are visible to the currently authenticated user.
