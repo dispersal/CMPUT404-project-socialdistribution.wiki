@@ -16,7 +16,8 @@ frontend/author/authorid/posts/ displays a feed with all posts created by that u
 
 **Post Creation**
 
-frontend/posts/create/ allows a user to create a post, with only title and content being required. The user can then set the visibility, content type, and upload images. To add a user to a private post, set the visibility type to private. An input box will appear, that allows the user to search for local users. Clicking add user will add the currently displayed user to see that post.
+frontend/posts/create/ allows a user to create a post, with only title and content being required. The user can then set the visibility, content type, and upload images. 
+To add a user to a private post, set the visibility type to private. An input box will appear, that allows the user to search for local users. Clicking add user will add the currently displayed user to see that post.
 Submitting the form will create the post, and redirect the user to their feed.
 
 **Friend Requests**
